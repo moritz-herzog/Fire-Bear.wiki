@@ -15,7 +15,5 @@ Currently Working on it #4.
 We and you should use comment and descirbe our code like this:
 
 `/// <summary>`
-
 `/// Interaction logic for MainWindow.xaml`
-
 `/// </summary>`
