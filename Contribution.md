@@ -7,7 +7,7 @@ You know how to Fork.
 #### Windows
 You need Visual Studio, then you are able to open the `Windows-Client.sln`-file.
 #### Linux
-You need Monodovelop an then you are good to go. Only open in `./win32/Linux-Solution/` the `Linux-Solution.sln`-File.
+You need Monodovelop and then you are good to go. Only open in `./win32/Linux-Solution/` the `Linux-Solution.sln`-File.
 ### 3. Create a Pullrequest to our repository
 
 ## Code Guidelines
